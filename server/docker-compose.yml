@@ -1,0 +1,8 @@
+services:
+  techmino:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      TECHMINO_ADDR: ":8081"
